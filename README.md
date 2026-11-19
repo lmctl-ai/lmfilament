@@ -4,6 +4,8 @@
 
 **Drive [Google Filament](https://github.com/google/filament) from LMScript with one static executable.**
 
+**Documentation:** [lmctl.com/tools/lmfilament](https://www.lmctl.com/tools/lmfilament/) · [skill](https://www.lmctl.com/tools/lmfilament/skill.html) · [guide](https://www.lmctl.com/tools/lmfilament/guide.html) · [reference](https://www.lmctl.com/tools/lmfilament/reference.html)
+
 lmfilament is a native host for the lmscript `_lmcode_` statement. It embeds Filament 1.78.1 (material compiler,
 engine, geometry tools) and exposes it through `private implementation detail`,
 the same way [lmhtml](https://github.com/lmctl-ai/lmhtml) and [lmcad](https://github.com/lmctl-ai/lmcad) do.
