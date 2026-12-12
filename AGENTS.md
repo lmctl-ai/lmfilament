@@ -2,6 +2,13 @@
 
 lmfilament drives Google Filament (3D rendering) from lmscript through the `_lmcode_` host mechanism. This repository is the public face only: README, docs, images, and `examples/*.lms`. Implementation source is private (`lmctlhq/lmfilament`); binaries (Linux x64/arm64) are released from there.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmfilament
+docs_for: lmctlhq/lmfilament
+```
+
 ## Layout
 
 - `README.md`: gallery, install, and usage.
