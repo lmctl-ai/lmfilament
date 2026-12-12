@@ -22,7 +22,7 @@ docs_for: lmctlhq/lmfilament
 - Keep README image links and example file names in sync.
 - Licences: README, docs, images and examples are MIT (`LICENSE-examples`); binaries use `LICENSE`.
 - Do not edit CI unless asked. Never commit secrets.
-- This repo is small (about 90 files), so there is no `durable-memory/`.
+- Start with [durable-memory/index.md](durable-memory/index.md) for project context, checks, and decisions.
 
 ## Check
 
