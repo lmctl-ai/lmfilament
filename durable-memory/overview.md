@@ -1,6 +1,6 @@
 # Overview
 
-lmfilament exposes Google Filament rendering to LMScript through the `_lmcode_` host mechanism. This checkout is the public documentation and examples repository for the private `lmctlhq/lmfilament` implementation.
+lmfilament exposes Google Filament's scene and material API to LMScript through the `_lmcode_` host mechanism. Filament runs on its noop backend and produces no pixels; PNGs come from lmfilament's own CPU preview rasterizer. This checkout is the public documentation and examples repository for the private `lmctlhq/lmfilament` implementation.
 
 - [README](../README.md) covers installation, usage, the gallery, builds, and downloads.
 - [Examples](../examples/) contains runnable LMScript programs.
